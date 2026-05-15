@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.nav{
+justify-content: space-between;
+    display: flex;
+    
+}
+
+header {
+  background-color: antiquewhite;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+.continer {
+  width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 20px;
+}
+
+button {
+  background-color: transparent;
+  border: 2px solid rgb(215, 38, 38);
+  border-radius: 10px;
+  cursor: pointer;
+}
